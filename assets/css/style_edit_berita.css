@@ -1,0 +1,21 @@
+/* style_edit_berita.css */
+
+body {
+    background-color: #fafafa;
+}
+
+h5 {
+    color: #0D47A1;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.card-panel {
+    border-radius: 10px;
+}
+
+input,
+textarea,
+select {
+    font-family: 'Poppins', sans-serif;
+}

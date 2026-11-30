@@ -1,0 +1,17 @@
+/* style_index.css */
+.hero {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(13, 71, 161, 0.08);
+}
+
+.card .card-content {
+    padding: 18px;
+}
+
+.badge-prio {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: #fff;
+}

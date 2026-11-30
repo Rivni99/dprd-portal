@@ -1,0 +1,8 @@
+/* style_admin.css */
+.card {
+    border-radius: 10px;
+}
+
+.datatable {
+    width: 100% !important;
+}
